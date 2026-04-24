@@ -1,0 +1,293 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap");
+
+.mm-over {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #0c0c14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: "DM Sans", sans-serif;
+  padding: 40px 16px;
+  box-sizing: border-box;
+}
+
+.mm-over-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 80, 80, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 80, 80, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.mm-over-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.15;
+}
+
+.mm-over-orb-1 {
+  width: 400px;
+  height: 400px;
+  background: #ff4545;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mm-over-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 860px;
+  align-items: start;
+}
+
+@media (max-width: 640px) {
+  .mm-over-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mm-panel {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mm-panel-title {
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #2e2e42;
+}
+
+.mm-over-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 80px;
+  line-height: 0.85;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.mm-over-title span {
+  color: #ff4545;
+}
+
+.mm-score-display {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px;
+  background: rgba(232, 255, 87, 0.04);
+  border: 1px solid rgba(232, 255, 87, 0.12);
+  border-radius: 10px;
+}
+
+.mm-score-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #4a4a5e;
+}
+
+.mm-score-value {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
+  color: #e8ff57;
+  line-height: 1;
+}
+
+.mm-score-suffix {
+  font-size: 13px;
+  color: #3a3a50;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.mm-result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  font-size: 13px;
+}
+
+.mm-result-row:last-child {
+  border-bottom: none;
+}
+
+.mm-result-key {
+  color: #3a3a50;
+  letter-spacing: 1px;
+}
+
+.mm-result-val {
+  color: #e8ff57;
+  font-weight: 500;
+}
+
+.mm-retry-btn {
+  width: 100%;
+  height: 52px;
+  background: #e8ff57;
+  border: none;
+  border-radius: 6px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: #0c0c14;
+  cursor: pointer;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+.mm-retry-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232, 255, 87, 0.25);
+}
+
+.mm-retry-btn:active {
+  transform: none;
+  box-shadow: none;
+}
+
+.mm-menu-btn {
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #3a3a50;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.mm-menu-btn:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #888;
+}
+
+.mm-lb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mm-lb-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.15s;
+}
+
+.mm-lb-row:last-child {
+  border-bottom: none;
+}
+
+.mm-lb-row.mm-you {
+  background: rgba(232, 255, 87, 0.05);
+  border-radius: 8px;
+  padding: 10px;
+  margin: 0 -10px;
+  border-bottom: none;
+}
+
+.mm-lb-rank {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 18px;
+  color: #2a2a38;
+  width: 24px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.mm-lb-rank.mm-gold {
+  color: #e8c957;
+}
+.mm-lb-rank.mm-silver {
+  color: #8a8a9a;
+}
+.mm-lb-rank.mm-bronze {
+  color: #a0602a;
+}
+
+.mm-lb-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+  font-family: "Bebas Neue", sans-serif;
+  color: #555;
+}
+
+.mm-lb-name {
+  flex: 1;
+  font-size: 13px;
+  color: #888;
+  letter-spacing: 0.5px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mm-lb-row.mm-you .mm-lb-name {
+  color: #e8ff57;
+}
+
+.mm-lb-flag {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.mm-lb-coins {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 18px;
+  color: #3a3a50;
+  min-width: 48px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.mm-lb-row.mm-you .mm-lb-coins {
+  color: #e8ff57;
+}
+
+.mm-you-tag {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: rgba(232, 255, 87, 0.12);
+  color: #e8ff57;
+  padding: 2px 8px;
+  border-radius: 100px;
+  margin-left: 8px;
+}

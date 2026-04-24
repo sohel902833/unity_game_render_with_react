@@ -1,0 +1,238 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap");
+
+.mm-start {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #0c0c14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: "DM Sans", sans-serif;
+}
+
+.mm-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(232, 255, 87, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 255, 87, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.mm-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, #0c0c14 100%);
+}
+
+.mm-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.18;
+  animation: mm-float 8s ease-in-out infinite;
+}
+
+.mm-orb-1 {
+  width: 420px;
+  height: 420px;
+  background: #e8ff57;
+  top: -100px;
+  right: -80px;
+  animation-delay: 0s;
+}
+
+.mm-orb-2 {
+  width: 300px;
+  height: 300px;
+  background: #57c8ff;
+  bottom: -60px;
+  left: -60px;
+  animation-delay: 3s;
+}
+
+@keyframes mm-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.05);
+  }
+}
+
+.mm-start-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  max-width: 520px;
+  width: 100%;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.mm-badge {
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #e8ff57;
+  border: 1px solid rgba(232, 255, 87, 0.25);
+  padding: 6px 16px;
+  border-radius: 100px;
+  background: rgba(232, 255, 87, 0.06);
+}
+
+.mm-logo-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.mm-logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(72px, 14vw, 120px);
+  color: #fff;
+  line-height: 0.9;
+  letter-spacing: 4px;
+  text-align: center;
+}
+
+.mm-logo span {
+  color: #e8ff57;
+}
+
+.mm-tagline {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #4a4a5e;
+  text-transform: uppercase;
+}
+
+.mm-stats-row {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+
+.mm-stat {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.mm-stat-value {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  color: #e8ff57;
+  line-height: 1;
+}
+
+.mm-stat-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #3a3a50;
+}
+
+.mm-play-btn {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  height: 58px;
+  background: #e8ff57;
+  border: none;
+  border-radius: 6px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  letter-spacing: 5px;
+  color: #0c0c14;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.mm-play-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0);
+  transition: background 0.2s;
+}
+
+.mm-play-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(232, 255, 87, 0.3);
+}
+
+.mm-play-btn:hover::after {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.mm-play-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.mm-how-to {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.mm-how-title {
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #2a2a3a;
+  text-align: center;
+}
+
+.mm-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mm-ctrl {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.mm-key {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 16px;
+  color: #e8ff57;
+}
+
+.mm-ctrl-label {
+  font-size: 9px;
+  color: #2a2a3a;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
